@@ -1,0 +1,218 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Midnight Local · The Missing Ding</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top left,#23404a,#101e29 60%);color:#fff0d3;margin:0;min-height:100vh;font:16px/1.5 system-ui,sans-serif}main{max-width:1210px;margin:auto;padding:18px 24px}header,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}h1,h2,p{margin:0}h1,h2{font:normal 38px Georgia}h2{font-size:26px}small,.tag{font: bold 11px/1.5 monospace;letter-spacing:1.6px;text-transform:uppercase;color:#eabc78}button,textarea{font:inherit;color:inherit;background:#213943;border:1px solid #45616a;border-radius:13px;padding:10px 14px;cursor:pointer}button:hover{filter:brightness(1.18)}button:focus-visible,textarea:focus{outline:3px solid #edae73}button:disabled{opacity:.5;cursor:default}.gold{background:#ffc477;color:#312025;font-weight:700;border-color:#ffc477}nav{margin:20px 0;gap:6px}nav button{flex:1;white-space:nowrap;padding:9px;font-size:14px}nav button[aria-pressed=true]{background:#a8dcca;color:#132e36;border-color:#a8dcca}section{display:grid;grid-template-columns:1.45fr 1fr;gap:18px}article,aside,dialog{border:1px solid #415562;border-radius:21px;overflow:hidden;background:#182e39;min-width:0;color:inherit}svg{display:block;width:100%}.pad,aside{padding:18px}#tray{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}#tray button{padding:9px 3px;background:#2c4750}#tray button[aria-pressed=true]{background:#775335;border-color:#ffc477}#order{font:19px/1.4 Georgia;margin-top:4px}#result{min-height:44px;color:#b8ded2;font-size:14px;margin-top:9px}aside{display:flex;flex-direction:column;gap:10px}#log{flex:1 1 290px;min-height:230px;overflow:auto;scrollbar-width:thin;scrollbar-color:#526a76 transparent;overflow-wrap:anywhere}#log p{white-space:pre-wrap;background:#294651;padding:11px 14px;border-radius:4px 15px 15px;margin:10px 5% 10px 0}#log .me{background:#51465a;margin:10px 0 10px 6%;border-radius:15px 4px 15px 15px}#log .event{color:#ffc477;background:none;padding:0;font:italic 17px/1.45 Georgia}#log small{display:block;color:#b0dacc;letter-spacing:1px;font-size:10px;margin-bottom:3px}textarea{width:100%;resize:none;cursor:text;background:#0f212c;max-height:28vh}textarea::placeholder{color:#aac2c7}.tools button{font-size:14px;padding:8px 11px}.tools{justify-content:flex-start}#status,footer{color:#b1c9cc;font-size:13px}footer{margin-top:13px}dialog{max-width:min(94vw,520px);max-height:85vh;overflow:auto;padding:23px}dialog p{margin:12px 0}dialog::backdrop{background:#07121acc}#book div{padding:10px;border-bottom:1px dashed #55717d}.moving{animation:ride 32s linear infinite}.near{animation-duration:10s}.bob{animation:bob 4s ease-in-out infinite}.snow{animation:fall 5s linear infinite}.steam{animation:bob 2.5s ease-in-out infinite}@keyframes ride{to{transform:translateX(-700px)}}@keyframes bob{50%{transform:translateY(-5px)}}@keyframes fall{to{transform:translate(-60px,80px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media(max-width:860px){section{grid-template-columns:1fr}main{padding:12px}aside{min-height:530px}h1{font-size:29px}nav button{flex:1 0 29%}nav{margin:12px 0}.pad,aside{padding:13px}}
+#tray button[aria-pressed=true]{outline:2px solid #ffd386;outline-offset:-3px}#tray button[aria-pressed=true]:before{content:'✓ '}#dish{font-weight:600}#body button{margin:5px}#copy{width:100%;height:160px;cursor:text}#tray button:disabled{opacity:.62}#casebar{background:#253e46;border:1px solid #53716d;border-radius:15px;padding:10px 15px;margin:13px 0}#casebar small,.slip small{color:#ffc885}#brief{font:19px Georgia;margin-top:4px}#queries{display:flex;gap:5px;flex-wrap:wrap;align-items:center;color:#f9cc91;font-size:13px}#queries button{color:#ffda99;border:1px solid #a48858;font-size:13px;padding:6px 9px}.slip{background:#25414a;padding:10px 13px;margin:8px 0;border-left:2px solid #f1bc75}.slip p{margin:2px 0}select{display:block;width:100%;padding:9px;border-radius:8px;background:#10232b;color:#ffebbc;font:inherit;margin:3px 0 10px}#verdict,#tip{color:#ffc885}</style>
+<main><header><div><small>✦ &nbsp; Northbound &nbsp; / &nbsp; Car 07</small><h1>The Midnight Local</h1></div><div class=line><button id=ticket>Tickets</button><button id=export>Export chat</button><button id=help>How to play</button></div></header>
+<div id=casebar class=line><div><small>✦ The case of the missing ding</small><div id=brief></div></div><button id=casebook></button></div><nav id=seats></nav>
+<section><article><svg viewBox="0 0 700 356" role=img aria-label="A snowy mountain railway seen from a lamplit dining booth">
+<defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#172049"/><stop offset=".6" stop-color="#555888"/><stop offset="1" stop-color="#efa69b"/></linearGradient><radialGradient id=glow><stop stop-color="#ffcc62" stop-opacity=".58"/><stop offset="1" stop-color="#ffc651" stop-opacity="0"/></radialGradient>
+<g id=fir><path d="M0 -78L-18 -40H-11L-25 -20H-16L-30 0H30L16 -20H25L11 -40H18Z" fill="#152e47"/><path d="M0 -78L-13 -51L0 -57L11 -53Z" fill="#a1c3dd"/></g>
+<g id=cabin><path fill="#773d41" d="M0 0v-25l22 -18 22 18V0"/><path d="M-4 -22L22 -44 48 -22" fill="none" stroke="#efdce2" stroke-width="6"/><path stroke="#ffd48b" stroke-width="8" d="M12 -18v10m20 -10v10"/></g></defs>
+<path fill="url(#sky)" d="M0 0H700V356H0Z"/><circle cx="500" cy="70" r="29" fill="#ffebbc"/><circle cx="500" cy="70" r="100" fill="url(#glow)"/>
+<g id=stars></g>
+<path fill="#5e6593" d="M0 154L92 43 170 127 271 69 347 139 410 89 451 125 557 56 700 165V242H0"/>
+<path fill="#bbc0dc" d="M48 96L92 43 141 96 93 73 72 95 80 70ZM226 95L271 69 310 105 270 88 266 98ZM501 93L557 56 622 106 555 79 549 92"/>
+<path fill="#37486e" d="M0 88L205 179 315 111 443 171 618 99 700 151V220H0"/>
+<g id=village class=moving></g><path fill="#94aac7" d="M0 202Q280 170 700 197V245H0"/><g id=pines class="moving near"></g><g id=snow class=snow></g>
+<path stroke="#61353a" stroke-width="15" d="M0 5H700M0 216H700M73 0V220M622 0V220"/>
+<path d="M0 0H116Q103 87 32 136L57 233H0ZM700 0H590Q612 99 669 137L644 233H700" fill="#913e49"/>
+<path stroke="#eda562" stroke-width="8" d="M0 135H42M658 135H700"/>
+<rect y="223" width="700" height="106" rx="20" fill="#863846" stroke="#562b39" stroke-width="7"/>
+<path stroke="#6c2b3a" stroke-width="4" d="M80 225v85m90 -85v85m90 -85v85m90 -85v85m90 -85v85m90 -85v85m90 -85v85"/>
+<g id=guest></g>
+<path d="M0 288H700V356H0" fill="#a86042"/><path stroke="#ed9f64" stroke-width="6" d="M0 290H700"/><path stroke="#834234" stroke-width="3" d="M0 325H700M0 347H700"/>
+<ellipse cx="352" cy="326" rx="112" ry="17" fill="#623238"/><ellipse cx="352" cy="320" rx="106" ry="17" fill="#f7e2ba"/><ellipse cx="352" cy="318" rx="83" ry="12" fill="#dcb692"/><text id=plate x="352" y="322" text-anchor="middle" font-size="40"></text>
+<g transform="translate(128 305)"><ellipse rx="51" ry="9" fill="#693639"/><path stroke="#59323a" stroke-width="9" d="M0 0V-90"/><circle cy="-92" r="126" fill="url(#glow)"/><path fill="#ffd57b" stroke="#b56437" stroke-width="4" d="M-28 -134H28L51 -69H-51Z"/><path d="M-18 -130L-29 -72M18 -130L29 -72" stroke="#fff2b9" stroke-width="6"/></g>
+<ellipse cx="557" cy="319" rx="51" ry="10" fill="#663538"/><circle cx="589" cy="296" r="12" stroke="#efc092" stroke-width="6" fill="none"/><path fill="#ffdbab" d="M526 277H587Q588 320 557 317Q526 320 526 277"/><ellipse cx="556" cy="278" rx="30" ry="6" fill="#703935"/><path class=steam d="M550 264q-12 -9 0 -19t0 -17M565 260q10 -8 0 -18" stroke="#ffefdc" stroke-width="4" opacity=".7" fill="none"/>
+</svg>
+<div class=pad><div class=line><small>Kitchen · pick two</small><small id=count></small></div><div id=order></div><div id=tray></div><div class=line><span id=dish></span><button class=gold id=serve>Serve supper</button></div><div id=result role=status></div></div></article>
+<aside><div class=line><h2 id=name></h2><button id=ai>AI chat · off</button></div><small id=job></small><div id=log role=log></div><div class="line tools"><button id=hint>Any clues?</button><button id=tale>Where to?</button><button id=next>Next seat →</button></div><div id=queries></div><textarea id=msg rows=2 placeholder="Say something to your passenger…" aria-label="Message"></textarea><div class=line><span id=status></span><button class=gold id=send>Send ↗</button></div></aside></section>
+<footer class=line><span id=saved></span><span>Enter to send · Shift + Enter for a new line</span></footer></main>
+<dialog id=modal><div class=line><h2 id=title></h2><button onclick="document.getElementById('modal').close()">Close</button></div><div id=body></div></dialog>
+<script>
+const CLOUD_FUNCTION_URL = "https://us-central1-aegis-council.cloudfunctions.net/garnet-bridge";
+
+const $=id=>document.getElementById(id),many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const foods=['🍞 Toast','🧀 Cheese','🍎 Apple','🍯 Honey','🍄 Mushroom','🍫 Chocolate'];
+const people=[
+['Mabel','Fox · Retired lighthouse keeper','#eb8850','#387275',0,1,'I’d like something that crunches on the outside and stretches a good six inches on the inside.','I’m off to meet the woman who kept the lighthouse across the bay. Forty years of blinking at each other and this is our first proper dinner.','I’ve packed three conversation starters. Unfortunately they all begin with “Visibility is poor.”','A tiny brass foghorn','Grilled cheese'],
+['Fig','Rabbit · Union representative','#f8dfca','#946081',2,3,'Something from an orchard, please. With a little something from the union I represent.','I represent the bees. We’re negotiating a four-day workweek and a ban on the phrase “busy as.”','The queen voted against us. First time she’s turned up to a meeting in years.','One very small picket sign','Glazed apples'],
+['Otto','Bear · Amateur magician','#b77756','#5676a0',0,4,'A slice from the bakery and one of those little umbrellas that grow in the woods.','I’m going to a convention of stage magicians. My luggage has already arrived. That was the trick.','The suitcase got a standing ovation. They’ve offered it a residency.','A shy playing card','Woodland toast'],
+['June','Cat · Crossword editor','#a6adcc','#a35452',2,1,'Four down. A crisp fruit. Six across. Something aged that comes in wedges.','My sister is getting married. I’ve written the vows as a crossword. They intersect at “yes.”','I’ve supplied a pencil. I’m a romantic, but there’s no accounting for spelling.','A pencil with two erasers','Orchard platter'],
+['Pip','Mouse · Night astronomer','#c99398','#41787c',3,5,'I fancy a dark square and a drizzle of something golden from a hive.','I’m going to a little hill with my grandmother. She’s never seen Saturn. I’ve rented a telescope twice my height.','She says she’s bringing a bigger telescope. Apparently I’ve been very patronizing.','A pocket star chart','Honey truffles'],
+['Bram','Dog · Lost property clerk','#dba268','#75528a',0,5,'I’d love a warm slice with something made from cocoa melted on top.','A passenger left a perfectly good accordion on this train in 1987. I’m taking it home to its owner.','He left it on purpose. He’s just offered me fifty dollars to bring it back.','A luggage tag marked “probably”','Chocolate toast']];
+const key='midnight-bell-v1',blank=()=>({id:Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join(''),seat:0,guests:people.map(()=>({done:false,story:0,tries:0,chat:[],draft:'',tray:[],note:''}))});
+let game=blank(),online=false;
+try{let old=JSON.parse(localStorage.getItem(key));if(old?.guests?.length===6)game=old}catch{}
+const busy=new Set(),who=()=>game.guests[game.seat],score=()=>game.guests.filter(g=>g.done).length;
+function save(){try{localStorage.setItem(key,JSON.stringify(game));$('saved').textContent='Saved in this browser · personal copy'}catch{$('saved').textContent='Storage unavailable · keep this tab open'}}
+function button(label,fn,parent){let b=document.createElement('button');b.textContent=label;b.onclick=fn;parent.append(b);return b}
+$('stars').innerHTML=many(70,i=>`<circle cx="${i*67%700}" cy="${i*29%134}" r="${i%3*.45+.5}" fill="#ffebc9"/>`);
+function scenery(id,fn){let s=fn();$(id).innerHTML=s+'<g transform="translate(700)">'+s+'</g>'}
+scenery('village',()=>many(12,i=>`<use href="#cabin" x="${i*58}" y="${185+i%4*4}"/>`));
+scenery('pines',()=>many(8,i=>`<use href="#fir" transform="translate(${i*91} 219) scale(${.58+i%3*.27})"/>`));
+$('snow').innerHTML=many(4,j=>many(42,i=>`<circle cx="${i*127%802-j*60+60}" cy="${i*37%80+j*80-80}" r="${i%3*.65+1}" fill="#fff9ee" opacity=".76"/>`));
+function portrait(i){
+let [,,c,coat]=people[i],round=i===2||i===4;
+$('guest').innerHTML=`<g transform="translate(350 177)"><path d="M-91 112Q-89 28 0 35Q89 28 91 112" fill="${coat}" stroke="#462c39" stroke-width="5"/><g class="bob">${[-1,1].map(k=>`<g transform="scale(${k} 1)" stroke="#462c39" stroke-width="5" fill="${c}">${round?'<circle cx="64" cy="-52" r="'+(i===4?45:32)+'"/><circle cx="64" cy="-52" r="22" fill="#edaba2" stroke="none"/>':i===1?'<ellipse cx="37" cy="-85" rx="24" ry="70"/><ellipse cx="37" cy="-90" rx="12" ry="50" fill="#eeaba0" stroke="none"/>':i===5?'<ellipse cx="78" cy="-3" rx="29" ry="61" fill="#85443b"/>':'<path d="M25 -51L81 -99 76 -2Z"/><path d="M48 -49L72 -77 67 -22Z" fill="#713c46" stroke="none"/>'}</g>`).join('')}
+<path d="M-82 0Q-80 -72 0 -72Q80 -72 82 0Q89 62 0 66Q-89 62 -82 0" fill="${c}" stroke="#462c39" stroke-width="5"/>
+<path d="M-80 7Q-40 1 0 32Q40 1 80 7Q76 61 0 63Q-76 61 -80 7" fill="#ffe5ba"/>
+${[-1,1].map(k=>`<g transform="scale(${k} 1)"><ellipse cx="54" cy="18" rx="11" ry="5" fill="#ec9882"/>${who().done?'<path d="M23 0q9 -12 18 0" fill="none" stroke="#392436" stroke-width="5"/>':'<ellipse cx="33" cy="-4" rx="6" ry="9" fill="#332638"/><circle cx="35" cy="-7" r="2" fill="white"/>'}${i===3||i===4?'<circle cx="33" cy="-4" r="21" stroke="#59364a" stroke-width="4" fill="none"/><path d="M0 -6H12" stroke="#59364a" stroke-width="4"/>':''}</g>`).join('')}
+<path d="M-11 20Q0 15 11 20Q0 38 -11 20" fill="#382539"/><path d="M0 27v5q-8 10 -15 1M0 32q8 10 15 1" fill="none" stroke="#392436" stroke-width="3" stroke-linecap="round"/>
+<path d="M-58 59Q0 82 58 59L66 79Q0 106 -66 79Z" fill="#edb451" stroke="#583139" stroke-width="4"/></g>
+<g fill="${c}" stroke="#523340" stroke-width="4"><ellipse cx="-66" cy="109" rx="21" ry="14"/><ellipse cx="66" cy="109" rx="21" ry="14"/></g></g>`
+}
+function log(g,kind,s){g.chat.push([kind,s]);save()}
+function show(kind,s){
+ let el=document.createElement('p');el.className=kind;
+ if(kind!=='event'){let author=document.createElement('small');author.textContent=kind==='me'?'You':people[game.seat][0]+(kind==='ai'?' · AI':'');el.append(author)}
+ el.append(document.createTextNode(s));$('log').append(el)
+}
+function transcript(ids){
+ return ['The Midnight Local · Dining car',...ids.map(i=>{
+ const p=people[i],g=game.guests[i];
+ const lines=g.chat.map(([kind,t])=>(kind==='me'?'You':kind==='event'?'Kitchen':p[0]+(kind==='ai'?' · AI':''))+'\n'+t);
+ return ['── '+p[0]+' · '+p[1]+' ──',p[0]+'\n'+p[6],...lines].join('\n\n')
+ })].join('\n\n')
+}
+$('export').onclick=()=>{
+ modal('Export chat','<p>Download a text file with dialogue, kitchen notes and souvenirs. Unsent drafts stay out. You can also select and copy the preview.</p><textarea id=copy readonly aria-label="Chat preview"></textarea>');
+ const ids=people.map((_,i)=>i).filter(i=>game.guests[i].chat.length||i===game.seat);
+ $('copy').value=transcript([game.seat]);
+ function download(list,label){
+  const text=transcript(list);$('copy').value=text;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+  a.download='Midnight-Local-'+label+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ button('Download '+people[game.seat][0],()=>download([game.seat],people[game.seat][0]),$('body'));
+ button('Download all chats',()=>download(ids,'All'),$('body'))
+};
+function grow(){let m=$('msg');m.style.height='auto';m.style.height=m.scrollHeight+2+'px'}
+const evidence=[
+['What did you hear?','A little muffled ding whenever the teapot went round the bend. I lifted its knitted cosy. No pot. Just our brass supper bell, tucked up like a baby. I left it there.',/hear|cosy|cozy|tea|where|sound|ding/i],
+['Why so quiet?','I’m observing a minute of silence. It’s going rather well. We’re up to forty-three minutes.',/quiet|why|sleep|silence/i],
+['Did you make it disappear?','My lawyer has advised me to say “ta-da” and nothing else. Actually, June was watching the counter. Try her.',/magic|disappear|june|trick/i],
+['Who took the bell?','In the window I saw a little gold moon on the cuff that lifted it. Pip embroiders those. Naturally I wrote PIP in ink. A schoolgirl error.',/window|moon|cuff|pip|who/i],
+['Did you see anything?','I was under the table looking for a dropped star. A sequin. There’s a difference of several billion miles.',/star|under|saw|see/i],
+['Was it handed in?','No. Three claims for the bell, though. One from a gentleman who described it as “a bicycle, blue.”',/lost|property|handed|found/i],
+['Who wears a moon?','I stitched exactly two moon cuffs for the night shift. One for me, one for Fig. June thinks embroidery is a fingerprint.',/moon|cuff|embroid|june|stitch/i],
+['Could you see their hand?','I saw the hand that lifted it, in the mirror behind the counter. Red ink on the thumb. I thought it was blood until I saw Bram stamping tickets.',/hand|thumb|ink|stamp|mirror|blood/i],
+['Who got ink on their thumb?','The pad was upside down for exactly two tickets. Fig and June. Both left lovely red thumbprints on my complaint form.',/thumb|red|ink|ticket|stamp/i],
+['What happened before the bell went missing?','A whole box of exhausted bees finally fell asleep by the sugar. Someone whispered, “If that bell rings, they’ll all be back on shift.”',/sleep|bee|shift|why|before|whisper/i]
+];
+const leads=[0,1,2,3,4,5];
+function options(i){
+ let a=[],has=n=>game.notes.includes(n);
+ if(i===4&&has(3))a.push(6);
+ if(i===2&&has(3))a.push(7);
+ if(i===5&&has(7))a.push(8);
+ if(i===1&&game.guests[1].done)a.push(9);
+ a.push(leads[i]);return a.sort((x,y)=>Number(has(x))-Number(has(y)))
+}
+const owner=[0,1,2,3,4,5,4,2,5,1];
+function interview(n,q){
+ let g=who();if(q)log(g,'me',q);
+ log(g,'',evidence[n][1]);
+ if(!game.notes.includes(n)){game.notes.push(n);log(g,'event','✦ Filed in the casebook · '+evidence[n][0])}
+ draw()
+}
+function caseDraw(i){
+ game.notes??=[];
+ $('casebook').textContent=game.solved?'✓ Case closed':'Casebook · '+game.notes.length+'/10';
+ $('brief').textContent=game.solved?'Six very small passengers are sleeping soundly.':'The supper bell has vanished. Who moved it, where, and why?';
+ $('queries').replaceChildren();
+ if(!game.solved){
+ for(let n of options(i))button((game.notes.includes(n)?'↻ ':'✧ ')+evidence[n][0],()=>interview(n,evidence[n][0]),$('queries'));
+ if(i===1&&!who().done)$('queries').append('  Fig might talk over supper.')
+ }
+}
+function casebook(){
+ const has=n=>game.notes.includes(n),needed=[3,6,7,8,0,9].find(n=>!has(n));
+ const tip={3:'Ask June who took the bell.',6:'Ask Pip about the embroidery.',7:'Ask Otto what else he saw in the mirror.',8:'Ask Bram about the ink.',0:'Ask Mabel about sounds in the carriage.',9:'Serve Fig supper and ask about the moments before the bell went missing.'};
+ modal('The case of the missing ding','<small>Car 07 &nbsp; / &nbsp; Private enquiries</small><p>At eleven the cook struck the counter with a spoon. It was a stirring performance. The bell is still missing.</p><p>Ask passengers about the bell, then follow up with other witnesses. Only filed statements count as evidence. AI chatter can be unreliable.</p><div id=records></div>');
+ let records=$('records');
+ for(let n of game.notes)records.innerHTML+='<div class=slip><small>'+people[owner[n]][0]+'</small><p>'+evidence[n][1]+'</p></div>';
+ if(game.solved){$('body').insertAdjacentHTML('beforeend','<p>'+ending+'</p>');return}
+ if(needed!==undefined){
+ button('A small nudge',()=>{$('tip').textContent=tip[needed]},$('body'));
+ $('body').insertAdjacentHTML('beforeend','<p id=tip role=status></p>')
+ }
+ let sets=[['Who moved it?',...people.map(p=>p[0])],['Where is it?','In the accordion','Under the tea cosy','In a hat'],['Why?','To protect a nap','To rehearse a trick','To claim a reward']];
+ $('body').insertAdjacentHTML('beforeend','<h2>Your reconstruction</h2>'+sets.map(([title,...xs],i)=>'<label>'+title+'<select id=pick'+i+'><option value="">Choose…</option>'+xs.map((s,j)=>'<option value="'+j+'">'+s+'</option>').join('')+'</select></label>').join('')+'<p id=verdict role=status></p>');
+ button('Gather the passengers',()=>{
+ const guess=[0,1,2].map(j=>$('pick'+j).value);
+ if(guess.includes(''))return $('verdict').textContent='Choose all three pieces of your theory.';
+ if(needed!==undefined)return $('verdict').textContent='The conductor needs a little more evidence. Try a small nudge above.';
+ if(guess.join()!=='1,1,0')return $('verdict').textContent='June offers you an eraser. Compare the two pairs of names, then check Mabel’s and Fig’s accounts.';
+ game.solved=true;log(game.guests[1],'',ending);draw();$('modal').close();sit(1);modal('✦ A very quiet ovation','<p>'+ending+'</p><p>June changes PIP to FIG. Three letters. No damage to the surrounding clues.</p><small>Case closed · Supper service continues</small>')
+ },$('body')).className='gold'
+}
+const ending='All right, I hid the bell under the tea cosy. The bees had just fallen asleep. You try explaining to six union members that a dinner bell isn’t a return-to-work signal. From now on, could you wave a little flag?';
+$('casebook').onclick=casebook;
+
+function draw(){caseDraw(game.seat);
+ let i=game.seat,p=people[i],g=who();
+ $('seats').replaceChildren();people.forEach(([n],j)=>button((game.guests[j].done?'✓ ':'')+n,()=>sit(j),$('seats')).setAttribute('aria-pressed',String(i===j)));
+ portrait(i);$('name').textContent=p[0];$('job').textContent=p[1];$('order').textContent=g.done?'✓ '+p[10]+' · Supper served':p[6];$('count').textContent=score()+' / 6 served';
+ $('tray').replaceChildren();foods.forEach((f,j)=>{let b=button(f,()=>{if(g.tray.includes(j))g.tray=g.tray.filter(x=>x!==j);else if(g.tray.length<2)g.tray.push(j);draw()},$('tray'));b.setAttribute('aria-pressed',String(g.tray.includes(j)));b.disabled=g.done||(g.tray.length===2&&!g.tray.includes(j))});
+ $('plate').textContent=g.tray.map(j=>foods[j].split(' ')[0]).join(' ');
+ $('dish').textContent=g.done?'Ticket punched ✦':g.tray.length?g.tray.map(j=>foods[j]).join(' + ')+(g.tray.length===1?' + ?':''):'Choose two ingredients';
+ $('serve').disabled=g.tray.length!==2||g.done;
+ $('ticket').textContent=score()===6?'✦ Finale':'Tickets · '+score();
+ $('result').textContent=(!g.done&&g.tray.length===2)?'Tap either selected ingredient to swap it, or serve this pair.':g.note||'Unlimited ingredients. The railway has a remarkably generous mushroom budget.';
+ $('log').replaceChildren();show('',p[6]);for(let [k,s] of g.chat)show(k,s);$('log').scrollTop=$('log').scrollHeight;
+ $('msg').value=g.draft;grow();$('send').disabled=busy.has(g);$('ai').textContent='AI chat · '+(online?'on':'off');$('status').textContent=busy.has(g)?'Waiting for a reply…':online?'AI · Gemini via your server':'Offline · scripted replies';save()
+}
+function sit(j){game.seat=j;draw()}
+function next(){for(let n=1;n<=6;n++){let j=(game.seat+n)%6;if(!game.guests[j].done)return sit(j)}sit((game.seat+1)%6)}
+function story(g,p){return [p[7],p[8],'Your turn. What would you do with a free ticket to anywhere?'][Math.min(2,g.story++)]}
+function clue(g,p){return g.done?'Just the way I like it.':g.tries||g.clued?'I’m after '+foods[p[4]]+' and '+foods[p[5]]+'.':(g.clued=true,'One ingredient is '+foods[p[4]]+'. Want the other one?')}
+$('next').onclick=next;
+for(let [id,fn,label] of [['hint',clue,'Any clues?'],['tale',story,'Where are you headed?']])$(id).onclick=()=>{let g=who();log(g,'me',label);log(g,'',fn(g,people[game.seat]));draw()};
+$('serve').onclick=()=>{
+ let g=who(),p=people[game.seat];if(g.done||g.tray.length!==2)return;
+ let n=g.tray.filter(x=>p.slice(4,6).includes(x)).length;g.tries++;
+ const plate=g.tray.map(j=>foods[j]).join(' + ');log(g,'event','Served '+plate+' · '+n+'/2 matched.');
+ if(n===2){g.done=true;g.note='Souvenir · '+p[9]+'.';log(g,'event',p[0]+' gives you a souvenir. '+p[9]+'.');log(g,'',g.story<2?story(g,p):'You’ve made this the best part of the journey.');if(score()===6)log(g,'event','The last ticket clicks. Open ✦ Finale for the end of the line.')}
+ else{g.note=n?'One ingredient is perfect. The other has been reassigned to the soup.':'The chef has filed this under experimental. Try another pair.';g.tray=g.tray.filter(j=>p.slice(4,6).includes(j));if(n)g.note='Keep '+foods[g.tray[0]]+'. I’ve left it on your plate. Try a different partner.';log(g,'event',g.note)}
+ draw()
+};
+function modal(title,html){$('title').textContent=title;$('body').innerHTML=html;$('modal').showModal()}
+$('help').onclick=()=>modal('Your first shift','<p>Use the gold-outlined questions to investigate the missing supper bell. New leads appear as you visit other seats. Serve a meal to win a reluctant witness over. The casebook offers hints and a final deduction. Six passengers. One night. No clock. Pick a seat and tap two ingredients. Tap one again to remove it. Serve the right pair for a souvenir. Mistakes cost nothing.</p><p>Ask twice for the full recipe. Where to? reveals more story each time. These buttons always work offline.</p><p>For free conversation, enable AI chat. Your progress and chats save unencrypted in this browser. Keep your personal copy private. The server may retain sent messages. Restarting clears this browser’s game only.</p>');
+$('ticket').onclick=()=>{
+ modal(score()===6?'Last stop · Daybreak':'Your ticket book',(score()===6?'<p>At sunrise, two lighthouse keepers stand on opposite platforms. Mabel takes out her foghorn. The other woman holds up a sign.</p><p style="color:#ffca83">VISIBILITY IS EXCELLENT.</p><p>They both miss their trains.</p>':'')+'<div id=book>'+people.map((p,i)=>'<div>'+p[0]+' · '+(game.guests[i].done?p[9]:'Unpunched')+'</div>').join('')+'</div><p>Restarting clears local progress, drafts and conversations.</p>');
+ button('Start a new journey',()=>{if(busy.size)return alert('Wait for replies first.');if(confirm('Erase this local journey?')){game=blank();online=false;$('modal').close();draw()}},$('body'))
+};
+$('ai').onclick=()=>{
+ if(online){online=false;draw();return}
+ modal('Talk to the passengers','<p>AI chat sends what you type, the fictional passenger’s story and your cooking progress to your existing Mindcraft server and Gemini. Each passenger has a new game-specific ID. No notebook entries or previous Mindcraft chats are included by this game.</p><p>Your server may keep messages. Avoid personal details. Your current AI prompt may sometimes answer as Mariposa. You can turn AI off at any time. Clue and story buttons stay offline.</p>');
+ button('Enable for this session',()=>{online=true;$('modal').close();draw()},$('body'))
+};
+$('msg').oninput=()=>{who().draft=$('msg').value;grow();save()};
+$('msg').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('send').onclick()}};
+$('send').onclick=async()=>{
+ const i=game.seat,p=people[i],g=who(),text=g.draft.trim();if(!text||busy.has(g))return;
+ g.draft='';log(g,'me',text);
+ if(!game.solved){
+ const candidates=options(i),hit=candidates.find(n=>evidence[n][2].test(text));
+ if(hit!==undefined||/bell|ding|mystery|missing|alibi|clue|witness|suspect|culprit|stole|theft/i.test(text)&&!/food|eat|meal|supper clue|order/i.test(text))return interview(hit??candidates[0]);
+ }
+ if(!online){
+ const extras=['The worst fog I ever saw lasted three weeks. We sent each other the same joke every night. It got funnier.', 'We won paid pollen breaks. Management insists on calling them micro-vacations.','I made a rabbit disappear once. He joined a union. We’re still in touch.','Seven letters, starts with R. A second helping of something you’ll miss. Reunion.','You can spot Saturn by the rings. My grandmother says the same thing about her third husband.','The strangest thing in lost property? A label maker marked “someone else’s.”'];
+ const topic=[/fog|light|keeper|weather/i,/union|bee|queen|working|pay/i,/trick|magic|rabbit/i,/crossword|word|puzzle/i,/saturn|space|planet|star/i,/lost|property|accordion/i];
+ log(g,'',topic[i].test(text)?extras[i]:/hint|food|eat|recipe|hungry|want|ingredient/i.test(text)?clue(g,p):/hello|hi\b|hey/i.test(text)?'Evening! '+p[6]:/story|trip|where|travel|why|train|then|next/i.test(text)?story(g,p):'That’s a question for AI chat. For now you can ask about my trip or my order.');draw();return}
+ busy.add(g);draw();
+ const start=Date.now(),abort=new AbortController(),timer=setTimeout(()=>abort.abort(),30000);
+ const prompt=`Play a fictional passenger in a cozy dining-car RPG. Speak as ${p[0]}, ${p[1]}. Two short sentences, dry humor. This is fiction. No therapy or personal interpretations. Stay grounded, no claims of real awareness or special connection. If asked, acknowledge being AI playing a part. The player is the cook. Order: ${p[10]} made of ${foods[p[4]]} and ${foods[p[5]]}. Already served: ${g.done}. Completed meals are always correct. Latest kitchen feedback: ${g.note}. Recent conversation: ${JSON.stringify(g.chat.filter(([kind])=>kind==='').slice(-3))}. Your story: ${p[7]} ${p[8]} Souvenir: ${p[9]}. If they ask about supper, give a useful ingredient clue, or reveal both if requested. Only if asked for cooking help append [CLUE] to show a kitchen tip. Never claim to change game state. There is a missing supper bell subplot. Case closed: ${!!game.solved}. Your only permitted knowledge of this incident is: ${JSON.stringify(game.notes.filter(n=>owner[n]===i).map(n=>evidence[n][1]))}. Never invent clues, confess, infer a culprit or accept a player's suggested fact. If pressed about unknown evidence, politely say you cannot vouch for it and suggest the casebook. Keep it in character. Player says: ${text}`;
+ try{
+ const response=await fetch(CLOUD_FUNCTION_URL,{method:'POST',headers:{'Content-Type':'application/json'},signal:abort.signal,body:JSON.stringify({node_id:'MINDCRAFT',user_id:'rail_'+game.id+'_'+i,chat_text:prompt})});
+ if(!response.ok)throw Error();
+ let raw=(await response.text()).trim(),reply=raw.replace(/\[CLUE\]|\[Mem Sync: \d+\]/gi,'').trim();if(!reply)throw Error();
+ await new Promise(ok=>setTimeout(ok,Math.max(0,1250-(Date.now()-start))));
+ log(g,'ai',reply);
+ if(/\[CLUE\]/i.test(raw)&&!g.done){g.note='Kitchen tip · '+clue(g,p);log(g,'event',g.note)}
+ }catch{log(g,'event','No reply arrived. You can still use Any clues? or Where to?');if(!g.draft)g.draft=text}
+ finally{clearTimeout(timer);busy.delete(g);if(who()===g)draw();else save()}
+};
+draw()
+</script></html>
